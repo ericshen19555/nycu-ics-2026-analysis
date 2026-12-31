@@ -1,0 +1,58 @@
+{
+  "_meta": {
+    "built_at": "2026-12-31T23:33:11+08:00",
+    "scope": "aggregate_only"
+  },
+  "announcement_id": "149000",
+  "announcement_time": "2026-12-15 16:06 UTC+8",
+  "reason": "1 TA fell ill 2.5 hours before Demo (18:30); 11 students reassigned to new time, room, and TA.",
+  "matched_count": 11,
+  "reassigned_fp_stats": {
+    "n": 11,
+    "mean": 69.8182,
+    "median": 69.5,
+    "std": 4.6852,
+    "min": 63.25,
+    "q25": 68.0,
+    "q75": 69.75,
+    "max": 81.75,
+    "gt_70_count": 2,
+    "eq_70_count": 0,
+    "lt_65_count": 1,
+    "pct_gt_70": 18.18
+  },
+  "other_fp_stats": {
+    "n": 77,
+    "mean": 69.9662,
+    "median": 69.5,
+    "std": 7.3001,
+    "min": 42.5,
+    "q25": 68.63,
+    "q75": 70.0,
+    "max": 94.0,
+    "gt_70_count": 11,
+    "eq_70_count": 9,
+    "lt_65_count": 8,
+    "pct_gt_70": 14.29
+  },
+  "fp_comparison": {
+    "mean_diff": -0.1481,
+    "welch_t": -0.0903,
+    "welch_df": 17.86,
+    "cohens_d": -0.021
+  },
+  "context_means": {
+    "midterm": {
+      "reassigned": 47.47,
+      "other": 57.96
+    },
+    "final_exam": {
+      "reassigned": 71.18,
+      "other": 83.47
+    },
+    "total": {
+      "reassigned": 83.27,
+      "other": 88.57
+    }
+  }
+}

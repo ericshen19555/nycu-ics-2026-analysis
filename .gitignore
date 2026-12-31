@@ -1,0 +1,9 @@
+# Private raw data (DO NOT COMMIT)
+raw_data/
+*.xlsx
+*.pdf
+*.tsv
+*.log
+__pycache__/
+*.pyc
+.DS_Store

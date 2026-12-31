@@ -1,0 +1,5 @@
+A###Alpha@@@10&&&5
+B###Beta@@@10&&&10
+U###Unpriced@@@5&&&3
+Z###ZeroPrice@@@1&&&2
+Dummy###Dummy@@@50&&&1

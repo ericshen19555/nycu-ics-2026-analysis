@@ -1,0 +1,8 @@
+M###MultiBatch@@@2&&&100
+M###MultiBatch@@@3&&&200
+M###MultiBatch@@@5&&&300
+T###Trigger100@@@1000&&&1
+T###Trigger100@@@1000&&&1
+D###Discount99@@@1000&&&500
+D###Discount99@@@1000&&&500
+Unp###UnpricedInReport@@@3&&&7

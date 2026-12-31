@@ -1,0 +1,176 @@
+{
+  "_meta": {
+    "built_at": "2026-12-31T23:33:11+08:00",
+    "scope": "aggregate_only"
+  },
+  "announcement_id": "145543",
+  "release_date": "2026-12-02",
+  "exam_date": "2026-12-22",
+  "days_before_exam": 20,
+  "bank_size": {
+    "cpe_1star": 49,
+    "leetcode_easy": 49,
+    "total": 98
+  },
+  "hit_summary": {
+    "from_leetcode_easy": 3,
+    "from_cpe_1star": 3,
+    "total_hit": 6,
+    "total_exam_problems": 6,
+    "hit_rate_pct": 100.0
+  },
+  "midterm_vs_final": {
+    "midterm_mean": 56.65,
+    "midterm_median": 60.0,
+    "midterm_std": 31.73,
+    "final_mean": 81.93,
+    "final_median": 97.5,
+    "final_std": 25.06,
+    "mean_gain": 25.28,
+    "median_gain": 37.5,
+    "regress_ge_20_count": 0,
+    "surge_ge_50_count": 14,
+    "per_problem_midterm_means": [
+      61.59,
+      64.32,
+      23.75,
+      74.26,
+      59.09,
+      2.67
+    ],
+    "per_problem_final_means": [
+      98.07,
+      85.57,
+      82.16,
+      69.32,
+      72.16,
+      27.84
+    ],
+    "per_problem_midterm_d": [
+      0.854,
+      0.875,
+      0.806,
+      0.69,
+      0.75,
+      0.092
+    ],
+    "per_problem_final_d": [
+      0.071,
+      0.5,
+      0.542,
+      0.879,
+      0.675,
+      0.871
+    ]
+  },
+  "mappings": [
+    {
+      "problem": "P1",
+      "title": "FizzBuzz Countdown",
+      "source_bank": "LeetCode Easy",
+      "source_id": "LC #412 (Fizz Buzz)",
+      "in_145543_bank": true,
+      "adaptation": "改成倒數輸出（Reverse Countdown）",
+      "weight_pts": 20,
+      "stats": {
+        "mean": 98.07,
+        "difficulty_p": 0.9807,
+        "zero_rate": 1.1,
+        "full_rate": 97.7,
+        "discrimination_d": 0.0708,
+        "rit": 0.1678
+      },
+      "judge_note": "97.7% 滿分、鑑別度 D=0.071（天花板效應，拖累 α）"
+    },
+    {
+      "problem": "P2",
+      "title": "Last Unique Char",
+      "source_bank": "LeetCode Easy",
+      "source_id": "LC #387 (First Unique Character)",
+      "in_145543_bank": true,
+      "adaptation": "First 改為 Last，字串長度拉大到 |s| ≤ 10⁵",
+      "weight_pts": 20,
+      "stats": {
+        "mean": 85.57,
+        "difficulty_p": 0.8557,
+        "zero_rate": 6.8,
+        "full_rate": 77.3,
+        "discrimination_d": 0.5,
+        "rit": 0.7162
+      },
+      "judge_note": "RE 62 次（定長陣列爆炸），但題總相關 r_it=0.716"
+    },
+    {
+      "problem": "P3",
+      "title": "Climbing Stairs",
+      "source_bank": "LeetCode Easy",
+      "source_id": "LC #70 (Climbing Stairs)",
+      "in_145543_bank": true,
+      "adaptation": "1/2 步改為 1/2/3 步（Tribonacci，n ≤ 36）",
+      "weight_pts": 20,
+      "stats": {
+        "mean": 82.16,
+        "difficulty_p": 0.8216,
+        "zero_rate": 10.2,
+        "full_rate": 76.1,
+        "discrimination_d": 0.5417,
+        "rit": 0.5145
+      },
+      "judge_note": "TLE 40 次（暴力遞迴超時地獄），滿分率 76.1%"
+    },
+    {
+      "problem": "P4",
+      "title": "Minesweeper",
+      "source_bank": "CPE 1-Star",
+      "source_id": "UVa 10189 (Minesweeper)",
+      "in_145543_bank": true,
+      "adaptation": "經典踩地雷改版，周圍 0 顆雷改印 '-'",
+      "weight_pts": 20,
+      "stats": {
+        "mean": 69.32,
+        "difficulty_p": 0.6932,
+        "zero_rate": 25.0,
+        "full_rate": 62.5,
+        "discrimination_d": 0.8792,
+        "rit": 0.7145
+      },
+      "judge_note": "WA 112 次，本卷鑑別度之王 D=0.879"
+    },
+    {
+      "problem": "P5",
+      "title": "Train Swapping",
+      "source_bank": "CPE 1-Star",
+      "source_id": "UVa 299 (Train Swapping)",
+      "in_145543_bank": true,
+      "adaptation": "經典火車交換（逆序對計數）",
+      "weight_pts": 20,
+      "stats": {
+        "mean": 72.16,
+        "difficulty_p": 0.7216,
+        "zero_rate": 15.9,
+        "full_rate": 69.3,
+        "discrimination_d": 0.675,
+        "rit": 0.5525
+      },
+      "judge_note": "穩定優質題 D=0.675，均分 72.2"
+    },
+    {
+      "problem": "P6",
+      "title": "Mutant Flatworld Explorers",
+      "source_bank": "CPE 1-Star",
+      "source_id": "UVa 118 (Mutant Flatworld Explorers)",
+      "in_145543_bank": true,
+      "adaptation": "經典機器人掉界留 scent 模擬，但配分僅 10 分 (G/10)",
+      "weight_pts": 10,
+      "stats": {
+        "mean": 27.84,
+        "difficulty_p": 0.2784,
+        "zero_rate": 60.2,
+        "full_rate": 20.5,
+        "discrimination_d": 0.8708,
+        "rit": 0.4514
+      },
+      "judge_note": "零分率 60.2%、D=0.871 鑑別力極佳卻只佔 10 分"
+    }
+  ]
+}

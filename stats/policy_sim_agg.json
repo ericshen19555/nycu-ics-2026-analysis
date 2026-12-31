@@ -1,0 +1,366 @@
+{
+  "_meta": {
+    "built_at": "2026-12-31T23:33:11+08:00",
+    "scope": "aggregate_only"
+  },
+  "description": "Comparison of 11/16 Promised Grading Policy (142186: 120% total, Mid 30%, both exams raw max 120 -> Final P6 G/5) vs 12/30 Actual Grading Policy (151809: 110% + Bonus, Mid 20%, Final P6 G/10).",
+  "max_actual_formula_error": 0.0,
+  "student_count": 88,
+  "final_p6_g5_vs_g10_changed_count": 7,
+  "promised_no_bonus": {
+    "actual_summary": {
+      "n": 88,
+      "mean": 87.9034,
+      "median": 92.325,
+      "std": 12.7406,
+      "min": 54.575,
+      "q25": 81.6,
+      "q75": 98.0988,
+      "max": 100.0
+    },
+    "promised_summary": {
+      "n": 88,
+      "mean": 89.4384,
+      "median": 96.7875,
+      "std": 13.4427,
+      "min": 52.575,
+      "q25": 81.5438,
+      "q75": 100.0,
+      "max": 100.0
+    },
+    "actual_raw_summary": {
+      "n": 88,
+      "mean": 88.6083,
+      "median": 92.325,
+      "std": 13.5676,
+      "min": 54.575,
+      "q25": 81.6,
+      "q75": 98.0988,
+      "max": 112.2
+    },
+    "promised_raw_summary": {
+      "n": 88,
+      "mean": 92.3026,
+      "median": 96.7875,
+      "std": 16.2197,
+      "min": 52.575,
+      "q25": 81.5438,
+      "q75": 104.4188,
+      "max": 118.2
+    },
+    "mean_delta_capped": -1.535,
+    "median_delta_capped": -1.05,
+    "mean_delta_raw": -3.6943,
+    "actual_capped_100_count": 16,
+    "promised_capped_100_count": 34,
+    "actual_fail_count": 3,
+    "promised_fail_count": 3,
+    "hurt_count_capped": 54,
+    "helped_count_capped": 17,
+    "unchanged_count_capped": 17,
+    "fail_to_pass_count": 0,
+    "pass_to_fail_count": 0,
+    "hist_delta_capped": [
+      {
+        "label": "[-12, -10)",
+        "lo": -12,
+        "hi": -10,
+        "count": 0
+      },
+      {
+        "label": "[-10, -8)",
+        "lo": -10,
+        "hi": -8,
+        "count": 0
+      },
+      {
+        "label": "[-8, -6)",
+        "lo": -8,
+        "hi": -6,
+        "count": 2
+      },
+      {
+        "label": "[-6, -4)",
+        "lo": -6,
+        "hi": -4,
+        "count": 14
+      },
+      {
+        "label": "[-4, -2)",
+        "lo": -4,
+        "hi": -2,
+        "count": 18
+      },
+      {
+        "label": "[-2, -0.01)",
+        "lo": -2,
+        "hi": -0.01,
+        "count": 20
+      },
+      {
+        "label": "[-0.01, 0.01)",
+        "lo": -0.01,
+        "hi": 0.01,
+        "count": 17
+      },
+      {
+        "label": "[0.01, 2)",
+        "lo": 0.01,
+        "hi": 2,
+        "count": 13
+      },
+      {
+        "label": "[2, 4)",
+        "lo": 2,
+        "hi": 4,
+        "count": 4
+      },
+      {
+        "label": "[4, 6]",
+        "lo": 4,
+        "hi": 6,
+        "count": 0
+      }
+    ],
+    "hist_delta_raw": [
+      {
+        "label": "[-14, -12)",
+        "lo": -14,
+        "hi": -12,
+        "count": 0
+      },
+      {
+        "label": "[-12, -10)",
+        "lo": -12,
+        "hi": -10,
+        "count": 0
+      },
+      {
+        "label": "[-10, -8)",
+        "lo": -10,
+        "hi": -8,
+        "count": 12
+      },
+      {
+        "label": "[-8, -6)",
+        "lo": -8,
+        "hi": -6,
+        "count": 9
+      },
+      {
+        "label": "[-6, -4)",
+        "lo": -6,
+        "hi": -4,
+        "count": 22
+      },
+      {
+        "label": "[-4, -2)",
+        "lo": -4,
+        "hi": -2,
+        "count": 13
+      },
+      {
+        "label": "[-2, 0)",
+        "lo": -2,
+        "hi": 0,
+        "count": 14
+      },
+      {
+        "label": "[0, 2)",
+        "lo": 0,
+        "hi": 2,
+        "count": 14
+      },
+      {
+        "label": "[2, 4)",
+        "lo": 2,
+        "hi": 4,
+        "count": 4
+      },
+      {
+        "label": "[4, 6]",
+        "lo": 4,
+        "hi": 6,
+        "count": 0
+      }
+    ]
+  },
+  "promised_with_bonus": {
+    "actual_summary": {
+      "n": 88,
+      "mean": 87.9034,
+      "median": 92.325,
+      "std": 12.7406,
+      "min": 54.575,
+      "q25": 81.6,
+      "q75": 98.0988,
+      "max": 100.0
+    },
+    "promised_summary": {
+      "n": 88,
+      "mean": 90.5916,
+      "median": 97.95,
+      "std": 13.0119,
+      "min": 54.575,
+      "q25": 83.8812,
+      "q75": 100.0,
+      "max": 100.0
+    },
+    "actual_raw_summary": {
+      "n": 88,
+      "mean": 88.6083,
+      "median": 92.325,
+      "std": 13.5676,
+      "min": 54.575,
+      "q25": 81.6,
+      "q75": 98.0988,
+      "max": 112.2
+    },
+    "promised_raw_summary": {
+      "n": 88,
+      "mean": 94.348,
+      "median": 97.95,
+      "std": 16.4427,
+      "min": 54.575,
+      "q25": 83.8812,
+      "q75": 106.4775,
+      "max": 122.2
+    },
+    "mean_delta_capped": -2.6881,
+    "median_delta_capped": -2.4625,
+    "mean_delta_raw": -5.7398,
+    "actual_capped_100_count": 16,
+    "promised_capped_100_count": 43,
+    "actual_fail_count": 3,
+    "promised_fail_count": 2,
+    "hurt_count_capped": 68,
+    "helped_count_capped": 0,
+    "unchanged_count_capped": 20,
+    "fail_to_pass_count": 0,
+    "pass_to_fail_count": 1,
+    "hist_delta_capped": [
+      {
+        "label": "[-12, -10)",
+        "lo": -12,
+        "hi": -10,
+        "count": 0
+      },
+      {
+        "label": "[-10, -8)",
+        "lo": -10,
+        "hi": -8,
+        "count": 0
+      },
+      {
+        "label": "[-8, -6)",
+        "lo": -8,
+        "hi": -6,
+        "count": 8
+      },
+      {
+        "label": "[-6, -4)",
+        "lo": -6,
+        "hi": -4,
+        "count": 19
+      },
+      {
+        "label": "[-4, -2)",
+        "lo": -4,
+        "hi": -2,
+        "count": 23
+      },
+      {
+        "label": "[-2, -0.01)",
+        "lo": -2,
+        "hi": -0.01,
+        "count": 18
+      },
+      {
+        "label": "[-0.01, 0.01)",
+        "lo": -0.01,
+        "hi": 0.01,
+        "count": 20
+      },
+      {
+        "label": "[0.01, 2)",
+        "lo": 0.01,
+        "hi": 2,
+        "count": 0
+      },
+      {
+        "label": "[2, 4)",
+        "lo": 2,
+        "hi": 4,
+        "count": 0
+      },
+      {
+        "label": "[4, 6]",
+        "lo": 4,
+        "hi": 6,
+        "count": 0
+      }
+    ],
+    "hist_delta_raw": [
+      {
+        "label": "[-14, -12)",
+        "lo": -14,
+        "hi": -12,
+        "count": 0
+      },
+      {
+        "label": "[-12, -10)",
+        "lo": -12,
+        "hi": -10,
+        "count": 0
+      },
+      {
+        "label": "[-10, -8)",
+        "lo": -10,
+        "hi": -8,
+        "count": 26
+      },
+      {
+        "label": "[-8, -6)",
+        "lo": -8,
+        "hi": -6,
+        "count": 17
+      },
+      {
+        "label": "[-6, -4)",
+        "lo": -6,
+        "hi": -4,
+        "count": 14
+      },
+      {
+        "label": "[-4, -2)",
+        "lo": -4,
+        "hi": -2,
+        "count": 15
+      },
+      {
+        "label": "[-2, 0)",
+        "lo": -2,
+        "hi": 0,
+        "count": 12
+      },
+      {
+        "label": "[0, 2)",
+        "lo": 0,
+        "hi": 2,
+        "count": 4
+      },
+      {
+        "label": "[2, 4)",
+        "lo": 2,
+        "hi": 4,
+        "count": 0
+      },
+      {
+        "label": "[4, 6]",
+        "lo": 4,
+        "hi": 6,
+        "count": 0
+      }
+    ]
+  }
+}

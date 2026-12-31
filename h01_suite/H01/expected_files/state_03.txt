@@ -1,0 +1,18 @@
+NEXT_BATCH 9
+PRODUCTS 4
+D 10
+Discount99
+M 150
+MultiBatch
+T 1
+Trigger100
+Unp -1
+UnpricedInReport
+PROMO 1
+T 1 D 99
+TOTALS 2810 553500 500
+BATCHES 4
+D 7 897 500
+T 4 800 1
+T 5 1000 1
+Unp 8 3 7

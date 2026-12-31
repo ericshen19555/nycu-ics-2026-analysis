@@ -1,0 +1,148 @@
+{
+  "_meta": {
+    "built_at": "2026-12-31T23:33:11+08:00",
+    "scope": "de_identified_summary"
+  },
+  "note": "Cross-check of H01 single-run 100%-spec-branch hack results vs actual Final Project scores across the 44 gradebook-matched repos.",
+  "matched_count": 44,
+  "hacked_stats": {
+    "n": 9,
+    "mean": 70.2511,
+    "median": 69.75,
+    "std": 14.2022,
+    "min": 42.5,
+    "q25": 63.75,
+    "q75": 75.38,
+    "max": 92.0,
+    "gt_70_count": 3,
+    "pct_gt_70": 33.3,
+    "ge_695_count": 6,
+    "pct_ge_695": 66.7
+  },
+  "hacked_excl_crash_stats": {
+    "n": 8,
+    "mean": 73.72,
+    "median": 69.75,
+    "std": 10.3318,
+    "min": 63.25,
+    "q25": 68.25,
+    "q75": 78.0675,
+    "max": 92.0,
+    "gt_70_count": 3,
+    "pct_gt_70": 37.5,
+    "ge_695_count": 6,
+    "pct_ge_695": 75.0
+  },
+  "pass_stats": {
+    "n": 34,
+    "mean": 70.7279,
+    "median": 69.75,
+    "std": 5.9979,
+    "min": 59.75,
+    "q25": 69.25,
+    "q75": 70.0,
+    "max": 94.0,
+    "gt_70_count": 4,
+    "pct_gt_70": 11.8,
+    "ge_695_count": 24,
+    "pct_ge_695": 70.6
+  },
+  "comparison_all": {
+    "mean_diff": -0.4768,
+    "welch_t": -0.0984,
+    "welch_df": 8.77,
+    "cohens_d": -0.0577
+  },
+  "comparison_excl_crash": {
+    "mean_diff": 2.9921,
+    "welch_t": 0.7884,
+    "welch_df": 8.14,
+    "cohens_d": 0.4303
+  },
+  "top12_anonymized": [
+    {
+      "rank": 1,
+      "fp": 94.0,
+      "h01": "PASS",
+      "repo_label": "ericshen19555__NYCU-ICS-final-project",
+      "root_cause": null
+    },
+    {
+      "rank": 2,
+      "fp": 92.0,
+      "h01": "HACKED",
+      "repo_label": "Repo #24",
+      "root_cause": "load_parse_buffer_truncation"
+    },
+    {
+      "rank": 3,
+      "fp": 88.75,
+      "h01": "PASS",
+      "repo_label": "Repo #41",
+      "root_cause": null
+    },
+    {
+      "rank": 4,
+      "fp": 86.13,
+      "h01": "HACKED",
+      "repo_label": "Repo #35",
+      "root_cause": "load_parse_buffer_truncation"
+    },
+    {
+      "rank": 5,
+      "fp": 80.0,
+      "h01": "PASS",
+      "repo_label": "Repo #05",
+      "root_cause": null
+    },
+    {
+      "rank": 6,
+      "fp": 75.38,
+      "h01": "HACKED",
+      "repo_label": "Repo #43",
+      "root_cause": "checkout_cart_not_closed_on_error"
+    },
+    {
+      "rank": 7,
+      "fp": 74.5,
+      "h01": "PASS",
+      "repo_label": "Repo #11",
+      "root_cause": null
+    },
+    {
+      "rank": 8,
+      "fp": 70.0,
+      "h01": "PASS",
+      "repo_label": "Repo #06",
+      "root_cause": null
+    },
+    {
+      "rank": 8,
+      "fp": 70.0,
+      "h01": "PASS",
+      "repo_label": "Repo #07",
+      "root_cause": null
+    },
+    {
+      "rank": 8,
+      "fp": 70.0,
+      "h01": "PASS",
+      "repo_label": "Repo #15",
+      "root_cause": null
+    },
+    {
+      "rank": 8,
+      "fp": 70.0,
+      "h01": "PASS",
+      "repo_label": "Repo #27",
+      "root_cause": null
+    },
+    {
+      "rank": 8,
+      "fp": 70.0,
+      "h01": "PASS",
+      "repo_label": "Repo #29",
+      "root_cause": null
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+P12345678901234###  Edge Name With Spaces 31ch   @@@1000&&&1
+S1### @@@1&&&10000
+S31###                               @@@2&&&50
+F###FIFO Item@@@2&&&10
+F###FIFO Item@@@3&&&20
+F###FIFO Item@@@4&&&30

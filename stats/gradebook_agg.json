@@ -1,0 +1,724 @@
+{
+  "_meta": {
+    "built_at": "2026-12-31T23:33:11+08:00",
+    "scope": "aggregate_only"
+  },
+  "counts": {
+    "midterm_snapshot": 98,
+    "final_snapshot": 88,
+    "dropped_after_midterm": 10
+  },
+  "formula_verification": {
+    "total_max_err": 12.2,
+    "total_err_gt_005": [
+      {
+        "sid": "Student #01",
+        "sheet": 100,
+        "calc": 100.675,
+        "err": 0.675
+      },
+      {
+        "sid": "Student #11",
+        "sheet": 100,
+        "calc": 101.12,
+        "err": 1.12
+      },
+      {
+        "sid": "Student #13",
+        "sheet": 100,
+        "calc": 103.989,
+        "err": 3.989
+      },
+      {
+        "sid": "115550025",
+        "sheet": 100,
+        "calc": 112.2,
+        "err": 12.2
+      },
+      {
+        "sid": "Student #19",
+        "sheet": 100,
+        "calc": 103.25,
+        "err": 3.25
+      },
+      {
+        "sid": "Student #24",
+        "sheet": 100,
+        "calc": 103.925,
+        "err": 3.925
+      },
+      {
+        "sid": "Student #25",
+        "sheet": 100,
+        "calc": 102.825,
+        "err": 2.825
+      },
+      {
+        "sid": "Student #37",
+        "sheet": 100,
+        "calc": 102.525,
+        "err": 2.525
+      },
+      {
+        "sid": "Student #40",
+        "sheet": 100,
+        "calc": 103.189,
+        "err": 3.189
+      },
+      {
+        "sid": "Student #45",
+        "sheet": 100,
+        "calc": 100.925,
+        "err": 0.925
+      },
+      {
+        "sid": "Student #53",
+        "sheet": 100,
+        "calc": 101.6,
+        "err": 1.6
+      },
+      {
+        "sid": "Student #55",
+        "sheet": 100,
+        "calc": 107.625,
+        "err": 7.625
+      },
+      {
+        "sid": "Student #77",
+        "sheet": 100,
+        "calc": 102.35,
+        "err": 2.35
+      },
+      {
+        "sid": "Student #81",
+        "sheet": 100,
+        "calc": 111.6,
+        "err": 11.6
+      },
+      {
+        "sid": "Student #86",
+        "sheet": 100,
+        "calc": 104.175,
+        "err": 4.175
+      }
+    ],
+    "midterm_rule_diffs": [],
+    "final_exam_rule_diffs": [
+      {
+        "sid": "Student #16",
+        "sheet": 98,
+        "sum_x_02_cap100": 100.0,
+        "raw_sum": 540.0
+      },
+      {
+        "sid": "Student #41",
+        "sheet": 81,
+        "sum_x_02_cap100": 82.0,
+        "raw_sum": 410.0
+      },
+      {
+        "sid": "Student #43",
+        "sheet": 88,
+        "sum_x_02_cap100": 92.0,
+        "raw_sum": 460.0
+      },
+      {
+        "sid": "Student #44",
+        "sheet": 97,
+        "sum_x_02_cap100": 98.0,
+        "raw_sum": 490.0
+      },
+      {
+        "sid": "Student #46",
+        "sheet": 85,
+        "sum_x_02_cap100": 88.0,
+        "raw_sum": 440.0
+      },
+      {
+        "sid": "Student #58",
+        "sheet": 81,
+        "sum_x_02_cap100": 86.0,
+        "raw_sum": 430.0
+      },
+      {
+        "sid": "Student #61",
+        "sheet": 94,
+        "sum_x_02_cap100": 100.0,
+        "raw_sum": 510.0
+      }
+    ],
+    "hw_rule_diffs": []
+  },
+  "dropped_vs_retained_at_midterm": {
+    "dropped": {
+      "count": 10,
+      "midterm_total": {
+        "n": 10,
+        "mean": 10.9,
+        "std": 22.6247,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 0.0,
+        "p75": 11.25,
+        "max": 71.0
+      },
+      "hw01_07_avg": {
+        "n": 10,
+        "mean": 66.2857,
+        "std": 44.5395,
+        "min": 0.0,
+        "p25": 25.0,
+        "median": 95.7143,
+        "p75": 100.0,
+        "max": 100.0
+      },
+      "ex01_07_done_pct": {
+        "n": 10,
+        "mean": 70.7143,
+        "std": 39.9049,
+        "min": 0.0,
+        "p25": 42.8571,
+        "median": 89.2857,
+        "p75": 100.0,
+        "max": 100.0
+      }
+    },
+    "retained": {
+      "count": 88,
+      "midterm_total": {
+        "n": 88,
+        "mean": 54.4568,
+        "std": 32.2217,
+        "min": 0.0,
+        "p25": 26.75,
+        "median": 57.0,
+        "p75": 80.45,
+        "max": 100.0
+      },
+      "hw01_07_avg": {
+        "n": 88,
+        "mean": 98.8231,
+        "std": 3.015,
+        "min": 85.7143,
+        "p25": 100.0,
+        "median": 100.0,
+        "p75": 100.0,
+        "max": 100.0
+      },
+      "ex01_07_done_pct": {
+        "n": 88,
+        "mean": 95.7792,
+        "std": 8.9067,
+        "min": 57.1429,
+        "p25": 92.8571,
+        "median": 100.0,
+        "p75": 100.0,
+        "max": 100.0
+      }
+    },
+    "dropped_cohorts": {
+      "by_degree": {
+        "bachelor": 8,
+        "master": 2
+      },
+      "by_admit_year": {
+        "114": 1,
+        "115": 7,
+        "314": 1,
+        "315": 1
+      },
+      "by_cs_vs_other": {
+        "CS(55x)": 8,
+        "Non-CS": 2
+      }
+    },
+    "dropped_students": [
+      {
+        "student_id": "Student #87",
+        "name": "",
+        "degree": "bachelor",
+        "admit_year": 115,
+        "dept_code": "550",
+        "midterm_attendance": "不在名單內",
+        "midterm_total": 71,
+        "midterm_probs": {
+          "P1": 100,
+          "P2": 55,
+          "P3": 0,
+          "P4": 100,
+          "P5": 100,
+          "P6": 0
+        },
+        "hw01_07_avg": 57.1429,
+        "ex01_07_done": "12/14"
+      },
+      {
+        "student_id": "Student #18",
+        "name": "",
+        "degree": "bachelor",
+        "admit_year": 115,
+        "dept_code": "550",
+        "midterm_attendance": null,
+        "midterm_total": 23,
+        "midterm_probs": {
+          "P1": 0,
+          "P2": 15,
+          "P3": 0,
+          "P4": 100,
+          "P5": 0,
+          "P6": 0
+        },
+        "hw01_07_avg": 100.0,
+        "ex01_07_done": "14/14"
+      },
+      {
+        "student_id": "Student #17",
+        "name": "",
+        "degree": "bachelor",
+        "admit_year": 115,
+        "dept_code": "550",
+        "midterm_attendance": null,
+        "midterm_total": 15,
+        "midterm_probs": {
+          "P1": 0,
+          "P2": 0,
+          "P3": 0,
+          "P4": 75,
+          "P5": 0,
+          "P6": 0
+        },
+        "hw01_07_avg": 100.0,
+        "ex01_07_done": "14/14"
+      },
+      {
+        "student_id": "Student #05",
+        "name": null,
+        "degree": "bachelor",
+        "admit_year": 114,
+        "dept_code": "550",
+        "midterm_attendance": null,
+        "midterm_total": 0,
+        "midterm_probs": {
+          "P1": 0,
+          "P2": 0,
+          "P3": 0,
+          "P4": 0,
+          "P5": 0,
+          "P6": 0
+        },
+        "hw01_07_avg": 95.7143,
+        "ex01_07_done": "14/14"
+      },
+      {
+        "student_id": "Student #15",
+        "name": "",
+        "degree": "bachelor",
+        "admit_year": 115,
+        "dept_code": "550",
+        "midterm_attendance": "缺考",
+        "midterm_total": 0,
+        "midterm_probs": {
+          "P1": 0,
+          "P2": 0,
+          "P3": 0,
+          "P4": 0,
+          "P5": 0,
+          "P6": 0
+        },
+        "hw01_07_avg": 100.0,
+        "ex01_07_done": "13/14"
+      },
+      {
+        "student_id": "Student #39",
+        "name": "",
+        "degree": "bachelor",
+        "admit_year": 115,
+        "dept_code": "550",
+        "midterm_attendance": "不在名單內",
+        "midterm_total": 0,
+        "midterm_probs": {
+          "P1": 0,
+          "P2": 0,
+          "P3": 0,
+          "P4": 0,
+          "P5": 0,
+          "P6": 0
+        },
+        "hw01_07_avg": 14.2857,
+        "ex01_07_done": "4/14"
+      },
+      {
+        "student_id": "Student #70",
+        "name": null,
+        "degree": "bachelor",
+        "admit_year": 115,
+        "dept_code": "550",
+        "midterm_attendance": "不在名單內",
+        "midterm_total": 0,
+        "midterm_probs": {
+          "P1": 0,
+          "P2": 0,
+          "P3": 0,
+          "P4": 0,
+          "P5": 0,
+          "P6": 0
+        },
+        "hw01_07_avg": 0.0,
+        "ex01_07_done": "2/14"
+      },
+      {
+        "student_id": "Student #92",
+        "name": null,
+        "degree": "bachelor",
+        "admit_year": 115,
+        "dept_code": "950",
+        "midterm_attendance": null,
+        "midterm_total": 0,
+        "midterm_probs": {
+          "P1": 0,
+          "P2": 0,
+          "P3": 0,
+          "P4": 0,
+          "P5": 0,
+          "P6": 0
+        },
+        "hw01_07_avg": 95.7143,
+        "ex01_07_done": "12/14"
+      },
+      {
+        "student_id": "Student #94",
+        "name": null,
+        "degree": "master",
+        "admit_year": 314,
+        "dept_code": "554",
+        "midterm_attendance": "不在名單內",
+        "midterm_total": 0,
+        "midterm_probs": {
+          "P1": 0,
+          "P2": 0,
+          "P3": 0,
+          "P4": 0,
+          "P5": 0,
+          "P6": 0
+        },
+        "hw01_07_avg": 0.0,
+        "ex01_07_done": "0/14"
+      },
+      {
+        "student_id": "Student #96",
+        "name": null,
+        "degree": "master",
+        "admit_year": 315,
+        "dept_code": "591",
+        "midterm_attendance": "缺考",
+        "midterm_total": 0,
+        "midterm_probs": {
+          "P1": 0,
+          "P2": 0,
+          "P3": 0,
+          "P4": 0,
+          "P5": 0,
+          "P6": 0
+        },
+        "hw01_07_avg": 100.0,
+        "ex01_07_done": "14/14"
+      }
+    ]
+  },
+  "midterm_attendance_counts": {
+    "(blank)": 88,
+    "缺考": 6,
+    "不在名單內": 4
+  },
+  "component_distributions": {
+    "exercises": {
+      "n": 88,
+      "mean": 98.4848,
+      "std": 4.9817,
+      "min": 66.6667,
+      "p25": 100.0,
+      "median": 100.0,
+      "p75": 100.0,
+      "max": 100.0
+    },
+    "hw": {
+      "n": 88,
+      "mean": 99.3111,
+      "std": 2.0323,
+      "min": 91.6667,
+      "p25": 100.0,
+      "median": 100.0,
+      "p75": 100.0,
+      "max": 100.0
+    },
+    "midterm": {
+      "n": 88,
+      "mean": 56.6477,
+      "std": 31.7288,
+      "min": 0.0,
+      "p25": 29.65,
+      "median": 60.0,
+      "p75": 81.95,
+      "max": 100.0
+    },
+    "final_exam": {
+      "n": 88,
+      "mean": 81.9318,
+      "std": 25.0571,
+      "min": 6.0,
+      "p25": 70.5,
+      "median": 97.5,
+      "p75": 100.0,
+      "max": 100.0
+    },
+    "final_project": {
+      "n": 88,
+      "mean": 69.9477,
+      "std": 7.0056,
+      "min": 42.5,
+      "p25": 68.5,
+      "median": 69.5,
+      "p75": 69.8125,
+      "max": 94.0
+    },
+    "bonus": {
+      "n": 88,
+      "mean": 2.0455,
+      "std": 1.3806,
+      "min": 0.0,
+      "p25": 1.0,
+      "median": 2.0,
+      "p75": 3.0,
+      "max": 4.0
+    },
+    "total": {
+      "n": 88,
+      "mean": 87.9034,
+      "std": 12.7406,
+      "min": 54.575,
+      "p25": 81.6,
+      "median": 92.325,
+      "p75": 98.0988,
+      "max": 100.0
+    }
+  },
+  "ceiling_stats": {
+    "midterm_raw_sum_gt_500_capped": 4,
+    "midterm_raw_sum_eq_600": 0,
+    "final_exam_raw_sum_gt_500_capped": 30,
+    "final_exam_raw_sum_eq_600": 15,
+    "final_exam_capped_100_count": 41,
+    "midterm_capped_100_count": 11,
+    "hw_100_count": 74,
+    "ex_100_count": 76,
+    "final_project_unique_counts": {
+      "42.5": 1,
+      "55.88": 1,
+      "56.5": 1,
+      "59.5": 1,
+      "59.75": 1,
+      "63.0": 1,
+      "63.25": 1,
+      "63.5": 1,
+      "63.75": 1,
+      "65.0": 1,
+      "65.75": 1,
+      "67.0": 1,
+      "67.25": 3,
+      "67.5": 3,
+      "67.75": 1,
+      "68.25": 2,
+      "68.5": 2,
+      "68.63": 1,
+      "68.75": 1,
+      "69.0": 4,
+      "69.13": 1,
+      "69.25": 6,
+      "69.5": 12,
+      "69.75": 18,
+      "70.0": 9,
+      "71.5": 1,
+      "73.0": 1,
+      "74.5": 1,
+      "75.38": 1,
+      "76.75": 1,
+      "80.0": 1,
+      "81.75": 2,
+      "86.13": 1,
+      "88.75": 1,
+      "91.5": 1,
+      "92.0": 1,
+      "94.0": 1
+    }
+  },
+  "cohorts": {
+    "by_degree": {
+      "bachelor": {
+        "count": 86,
+        "midterm_mean": 57.3837,
+        "final_exam_mean": 82.3721,
+        "final_project_mean": 69.9494,
+        "hw_mean": 99.2951,
+        "exercises_mean": 98.4496,
+        "bonus_mean": 2.0814,
+        "total_mean": 88.1951
+      },
+      "master": {
+        "count": 2,
+        "midterm_mean": 25.0,
+        "final_exam_mean": 63.0,
+        "final_project_mean": 69.875,
+        "hw_mean": 100.0,
+        "exercises_mean": 100.0,
+        "bonus_mean": 0.5,
+        "total_mean": 75.3625
+      }
+    },
+    "by_admit_year": {
+      "115": {
+        "count": 79,
+        "midterm_mean": 56.5291,
+        "final_exam_mean": 82.3291,
+        "final_project_mean": 70.0667,
+        "hw_mean": 99.2932,
+        "exercises_mean": 98.6287,
+        "bonus_mean": 2.1646,
+        "total_mean": 88.1009
+      },
+      "114": {
+        "count": 3,
+        "midterm_mean": 38.8,
+        "final_exam_mean": 76.0,
+        "final_project_mean": 68.1667,
+        "hw_mean": 98.6111,
+        "exercises_mean": 100.0,
+        "bonus_mean": 1.3333,
+        "total_mean": 82.135
+      },
+      "112": {
+        "count": 2,
+        "midterm_mean": 91.5,
+        "final_exam_mean": 100.0,
+        "final_project_mean": 69.44,
+        "hw_mean": 99.6875,
+        "exercises_mean": 95.8333,
+        "bonus_mean": 0.5,
+        "total_mean": 98.6226
+      },
+      "113": {
+        "count": 2,
+        "midterm_mean": 84.9,
+        "final_exam_mean": 76.0,
+        "final_project_mean": 68.5,
+        "hw_mean": 100.0,
+        "exercises_mean": 91.6667,
+        "bonus_mean": 1.5,
+        "total_mean": 90.58
+      },
+      "315": {
+        "count": 2,
+        "midterm_mean": 25.0,
+        "final_exam_mean": 63.0,
+        "final_project_mean": 69.875,
+        "hw_mean": 100.0,
+        "exercises_mean": 100.0,
+        "bonus_mean": 0.5,
+        "total_mean": 75.3625
+      }
+    },
+    "by_dept_code": {
+      "550": {
+        "count": 79,
+        "midterm_mean": 58.6405,
+        "final_exam_mean": 84.2785,
+        "final_project_mean": 70.0462,
+        "hw_mean": 99.2906,
+        "exercises_mean": 98.4177,
+        "bonus_mean": 2.0886,
+        "total_mean": 88.9853
+      },
+      "950": {
+        "count": 3,
+        "midterm_mean": 32.3333,
+        "final_exam_mean": 50.0,
+        "final_project_mean": 68.25,
+        "hw_mean": 98.6111,
+        "exercises_mean": 100.0,
+        "bonus_mean": 2.3333,
+        "total_mean": 74.0667
+      },
+      "591": {
+        "count": 2,
+        "midterm_mean": 25.0,
+        "final_exam_mean": 63.0,
+        "final_project_mean": 69.875,
+        "hw_mean": 100.0,
+        "exercises_mean": 100.0,
+        "bonus_mean": 0.5,
+        "total_mean": 75.3625
+      },
+      "511": {
+        "count": 1,
+        "midterm_mean": 51.0,
+        "final_exam_mean": 40.0,
+        "final_project_mean": 70.0,
+        "hw_mean": 99.5833,
+        "exercises_mean": 100.0,
+        "bonus_mean": 0.0,
+        "total_mean": 73.1375
+      },
+      "611": {
+        "count": 1,
+        "midterm_mean": 50.4,
+        "final_exam_mean": 84.0,
+        "final_project_mean": 69.75,
+        "hw_mean": 100.0,
+        "exercises_mean": 100.0,
+        "bonus_mean": 3.0,
+        "total_mean": 89.205
+      },
+      "700": {
+        "count": 1,
+        "midterm_mean": 78.0,
+        "final_exam_mean": 72.0,
+        "final_project_mean": 67.5,
+        "hw_mean": 100.0,
+        "exercises_mean": 91.6667,
+        "bonus_mean": 2.0,
+        "total_mean": 88.2
+      },
+      "701": {
+        "count": 1,
+        "midterm_mean": 26.0,
+        "final_exam_mean": 80.0,
+        "final_project_mean": 70.0,
+        "hw_mean": 100.0,
+        "exercises_mean": 100.0,
+        "bonus_mean": 2.0,
+        "total_mean": 82.2
+      }
+    },
+    "by_cs_vs_other": {
+      "CS(55x)": {
+        "count": 79,
+        "midterm_mean": 58.6405,
+        "final_exam_mean": 84.2785,
+        "final_project_mean": 70.0462,
+        "hw_mean": 99.2906,
+        "exercises_mean": 98.4177,
+        "bonus_mean": 2.0886,
+        "total_mean": 88.9853
+      },
+      "Non-CS": {
+        "count": 9,
+        "midterm_mean": 39.1556,
+        "final_exam_mean": 61.3333,
+        "final_project_mean": 69.0833,
+        "hw_mean": 99.4907,
+        "exercises_mean": 99.0741,
+        "bonus_mean": 1.6667,
+        "total_mean": 78.4075
+      }
+    }
+  }
+}

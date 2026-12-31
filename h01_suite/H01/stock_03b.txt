@@ -1,0 +1,5 @@
+R###RoundItem@@@10&&&1
+Th###ThreshItem@@@10&&&1
+Gm1###GiftMarginNeg1@@@1&&&10
+G0###GiftMargin0@@@1&&&10
+Gp1###GiftMarginPos1@@@5&&&10

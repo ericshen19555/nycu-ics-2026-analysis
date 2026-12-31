@@ -1,0 +1,19 @@
+NEXT_BATCH 9
+PRODUCTS 7
+G1 100
+GiftOne
+G2 100
+GiftTwo
+G3 100
+GiftThree
+G4 500
+GiftFour
+Main 1000
+MainPurchase
+Neg 1
+NegativeMargin
+z1 100
+LowercaseTie
+PROMO 0
+TOTALS 10000 100 425
+BATCHES 0

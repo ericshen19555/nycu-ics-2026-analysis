@@ -1,0 +1,19 @@
+NEXT_BATCH 6
+PRODUCTS 5
+G0 10
+GiftMargin0
+Gm1 9
+GiftMarginNeg1
+Gp1 11
+GiftMarginPos1
+R 3
+RoundItem
+Th 2000
+ThreshItem
+PROMO 1
+Th 1 R 17
+TOTALS 6021 8 40
+BATCHES 3
+Gp1 5 3 10
+R 1 8 1
+Th 2 4 1

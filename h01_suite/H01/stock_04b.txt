@@ -1,0 +1,8 @@
+G1###GiftOne@@@1&&&90
+G1###GiftOne@@@1&&&10
+G2###GiftTwo@@@2&&&50
+G3###GiftThree@@@1&&&10
+G4###GiftFour@@@1&&&5
+Neg###NegativeMargin@@@1&&&200
+z1###LowercaseTie@@@1&&&10
+Main###MainPurchase@@@10&&&10

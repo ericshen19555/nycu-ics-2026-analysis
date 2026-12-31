@@ -1,0 +1,19 @@
+NEXT_BATCH 7
+PRODUCTS 4
+F 100
+FIFO Item
+P12345678901234 10000
+  Edge Name With Spaces 31ch   
+S1 1
+ 
+S31 -1
+                               
+PROMO 0
+TOTALS 0 0 0
+BATCHES 6
+F 4 2 10
+F 5 3 20
+F 6 4 30
+P12345678901234 1 1000 1
+S1 2 1 10000
+S31 3 2 50
